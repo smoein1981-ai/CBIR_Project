@@ -1,0 +1,2 @@
+threshold,accuracy,precision,recall,f1_score,auc,eer,eer_threshold,true_negative,false_positive,false_negative,true_positive
+0.43548694252967834,0.98,1.0,0.96,0.9795918367346939,0.983668,0.01200000000000001,0.2863326966762543,500,0,20,480

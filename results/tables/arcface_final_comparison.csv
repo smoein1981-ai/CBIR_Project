@@ -1,0 +1,12 @@
+Task,Metric,Value
+Face Verification,Accuracy,0.98
+Face Verification,Precision,1.0
+Face Verification,Recall,0.96
+Face Verification,F1-Score,0.9795918367346939
+Face Verification,AUC,0.983668
+Face Verification,EER,0.01200000000000001
+Face Identification,Rank-1,0.97
+Face Identification,Rank-5,0.97
+Face Identification,Rank-10,0.97
+Face Identification,Rank-20,0.97
+Face Identification,Rank-50,1.0

@@ -1,0 +1,2 @@
+model,gallery_identities,gallery_images,query_images,correct_identifications,incorrect_identifications,rank1_accuracy
+ArcFace,50,50,200,194,6,0.97
