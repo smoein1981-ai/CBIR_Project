@@ -1,0 +1,11 @@
+rank,query_person,retrieved_person,similarity,image_path
+1,Antonio_Banderas,Antonio_Banderas,0.5385603308677673,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\Antonio_Banderas\Antonio_Banderas_0004.jpg
+2,Antonio_Banderas,Carlos_Moya,0.13224154710769653,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\Carlos_Moya\Carlos_Moya_0009.jpg
+3,Antonio_Banderas,Martina_McBride,0.12963469326496124,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\Martina_McBride\Martina_McBride_0004.jpg
+4,Antonio_Banderas,George_Lopez,0.10951579362154007,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\George_Lopez\George_Lopez_0002.jpg
+5,Antonio_Banderas,Woody_Allen,0.08742083609104156,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\Woody_Allen\Woody_Allen_0001.jpg
+6,Antonio_Banderas,Igor_Ivanov,0.0832289308309555,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\Igor_Ivanov\Igor_Ivanov_0018.jpg
+7,Antonio_Banderas,Geoff_Hoon,0.08321166038513184,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\Geoff_Hoon\Geoff_Hoon_0002.jpg
+8,Antonio_Banderas,John_Allen_Muhammad,0.0801052451133728,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\John_Allen_Muhammad\John_Allen_Muhammad_0003.jpg
+9,Antonio_Banderas,Naomi_Watts,0.07815293967723846,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\Naomi_Watts\Naomi_Watts_0001.jpg
+10,Antonio_Banderas,Thomas_OBrien,0.07617352902889252,D:\CBIR_Project\data\lfw\lfw-deepfunneled\lfw-deepfunneled\Thomas_OBrien\Thomas_OBrien_0009.jpg
